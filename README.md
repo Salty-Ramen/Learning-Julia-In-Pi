@@ -52,10 +52,12 @@ Learning-Julia-final/
 
 ## Quick start
 
+**pi** is a coding agent tutor built on Claude. It loads project-specific configuration (system prompts, custom skills, and slash commands) from `.pi/` — keeping your global setup untouched. Get it at [earendil-works/pi](https://github.com/earendil-works/pi) or via `npm install -g @earendil-works/pi`.
+
 ### 1. Prerequisites
 
 - Julia 1.10+ (for Phase 1 and 2)
-- pi (you already have this, since you're reading this file)
+- pi (see above)
 - For Phase 1 §§3.4 and 3.5: MIT/GNU Scheme, Racket with `#lang sicp`, or
   Chicken Scheme (install when you get there, not now)
 
@@ -130,15 +132,4 @@ Don't install upfront. Each project's directory will add deps as you arrive
 at it, so the resolver stays fast and you learn the ecosystem piecewise.
 See `phase2/PHASE2.md` and each project's `README.md` when you get there.
 
-## Why nothing is in `~/.pi/`
 
-pi's docs specify that `./.pi/SYSTEM.md`, `./.pi/skills/`, `./.pi/prompts/`,
-and `./.pi/settings.json` are **project-local** and only loaded when pi is
-launched from inside this directory (or a subdirectory up to the nearest
-git/filesystem boundary).
-
-The `.pi/SYSTEM.md` here fully replaces pi's default coding-agent system
-prompt while in this directory. That's what we want — the tutor is not a
-coding agent, it's a disciplined SICP tutor.
-
-Running pi in any other directory uses your normal global config, untouched.
