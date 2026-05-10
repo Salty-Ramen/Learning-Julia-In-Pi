@@ -1,0 +1,15 @@
+name = "SICPWithJulia"
+uuid = "7fd4b6b7-5397-4d8b-8fd8-bd3166d36e3b"
+authors = ["saltyramen"]
+version = "0.1.0"
+
+[deps]
+
+[compat]
+julia = "1.10"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

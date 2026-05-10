@@ -1,0 +1,10 @@
+# This file is machine-generated - editing it directly is not advised
+
+julia_version = "1.12.1"
+manifest_format = "2.0"
+project_hash = "9a7242799467d3b75992f979fb02e479506865de"
+
+[[deps.SICPWithJulia]]
+path = "."
+uuid = "7fd4b6b7-5397-4d8b-8fd8-bd3166d36e3b"
+version = "0.1.0"
